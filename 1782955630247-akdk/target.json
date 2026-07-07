@@ -1,0 +1,11 @@
+{
+    "include": [
+        {
+            "keyboard": "1782955630247",
+            "keymap": "vial",
+            "target": "uf2",
+            "flags": "EXTRAFLAGS=\"\"",
+            "name": "1782955630247_vial"
+        }
+    ]
+}
